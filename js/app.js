@@ -46,6 +46,7 @@ const tools = [
   { name: "PageSpeed Insights", category: "frontend", tag: "PERF", url: "https://pagespeed.web.dev/", description: "Performans, erişilebilirlik ve SEO sinyalleri için ücretsiz analiz." },
   { name: "Postman Public API Network", category: "backend", tag: "API", url: "https://www.postman.com/explore", description: "API keşfi, test ve koleksiyon inceleme için ücretsiz kaynak." },
   { name: "JSONPlaceholder", category: "backend", tag: "MOCK", url: "https://jsonplaceholder.typicode.com/", description: "Frontend prototipleri için sahte REST API." },
+  { name: "Agent QA", category: "testing", tag: "QA", url: "https://github.com/vostride/agent-qa", description: "AI ajanları için görev tabanlı değerlendirmeler çalıştırır; web, mobil ve GitHub iş akışlarını destekler." },
   { name: "OWASP Cheat Sheet", category: "security", tag: "SEC", url: "https://cheatsheetseries.owasp.org/", description: "Web güvenliği için uygulanabilir kontrol listeleri ve rehberler." },
   { name: "CISA KEV Catalog", category: "security", tag: "KEV", url: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", description: "Aktif istismar edilen açıkları takip etmek için resmi kaynak." },
   { name: "Public APIs", category: "data", tag: "DATA", url: "https://github.com/public-apis/public-apis", description: "Ücretsiz ve public API fikirleri için genis kaynak listesi." },
